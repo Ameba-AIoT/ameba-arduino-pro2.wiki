@@ -1,0 +1,1 @@
+[FAQ at forum](https://forum.amebaiot.com/tag/amebapro2_faq)
