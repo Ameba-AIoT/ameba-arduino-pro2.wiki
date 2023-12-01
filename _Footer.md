@@ -1,1 +1,1 @@
-![pyexe](https://github.com/ambiot/ambpro2_arduino/assets/35476432/d5181b4d-6a2a-43d2-957c-eeaf2ca90a3e)
+![pyexe (1) (1)](https://github.com/ambiot/ambpro2_arduino/assets/35476432/fb200c75-5de5-4111-abff-4dfec7690469)
