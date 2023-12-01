@@ -10,4 +10,4 @@ Following are some useful links.
 [Facebook Group CN ](https://www.facebook.com/groups/AmebaIoT/), 
 [Seeed Studio Purchase link](https://www.seeedstudio.com/AMB82-MINI-RTL8735B-IoT-AI-Camera-Dev-Board-p-5584.html?queryID=b2eb56317886c152a41b66700c587bfb&objectID=5584&indexName=bazaar_retailer_products)
 
-![BaiduShurufa_2023-11-27_15-46-50](https://github.com/ambiot/ambpro2_arduino/assets/35476432/003cc921-b891-4169-bc9a-3c74b5f899b2)
+![github_home_p002](https://github.com/ambiot/ambpro2_arduino/assets/35476432/e109a837-e147-47f3-855d-34ba64f13751)
