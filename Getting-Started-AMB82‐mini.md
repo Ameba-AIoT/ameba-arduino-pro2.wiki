@@ -1,0 +1,1 @@
+[Getting Started to use AMB82‐mini with Arduino IDE](https://www.amebaiot.com/en/amebapro2-amb82-mini-arduino-getting-started/)
