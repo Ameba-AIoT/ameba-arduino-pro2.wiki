@@ -8,6 +8,7 @@
 
 # Software APIs 
 * [API Documents](https://github.com/ambiot/ambpro2_arduino/wiki/API-Documents)
+* [Push/ Pull Request/ Coding Style Check](https://github.com/ambiot/ambpro2_arduino/wiki/Push--Pull-Request--Coding-Style-Check)
 
 # Need Help?
 * [FAQ](https://github.com/ambiot/ambpro2_arduino/wiki/FAQ)
