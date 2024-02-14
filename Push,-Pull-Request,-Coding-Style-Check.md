@@ -23,11 +23,18 @@
 * There is a mbed coding check for all `Push` and `PR`. It is based on [clang format 17](https://releases.llvm.org/17.0.1/tools/clang/docs/ClangFormatStyleOptions.html). Refer to [Coding_Style](https://github.com/M-ichae-l/Coding_Style/tree/main/coding_style_mbed) for detail settings.
 * You can refer to the following steps to do coding style formatting
     * Install clang-format 17 at any platform you comfortable with. Then run `clang-format-17 -n --Werror --style=file:"Coding_Style/.clang-format" $file-name` for the target file to be formatting.
-    * Following process is an example using [VScode](https://code.visualstudio.com/) by windows 10.
+    * Example using [VScode](https://code.visualstudio.com/), windows 10.
         1. Install VScode
         2. open VScode and go to extension page
         * ![2024-2-6_17-23-9](https://github.com/ambiot/ambpro2_arduino/assets/35476432/a393e84a-aacc-45b9-956e-02972de81008)
-        3. open the file and right click choose `Format Document`
+        3. open extension setting 
+        * ![2024-2-14_11-18-19](https://github.com/ambiot/ambpro2_arduino/assets/35476432/a707e682-b402-42c5-88f1-e2be1e201f5f)
+        4. find `Clang-format: Style` and set as `file`
+        * ![2024-2-14_11-20-59](https://github.com/ambiot/ambpro2_arduino/assets/35476432/fa14bf76-7454-4f17-a33b-274807a19095)
+        5. The `.clang-format` and `.clang-format-ignore` should placed at workspace
+            * current folder 
+            * parents folder
+        6. open the file and right click choose `Format Document`
         * ![2024-2-6_17-26-7](https://github.com/ambiot/ambpro2_arduino/assets/35476432/563ecd4e-d6f6-459b-8714-0cc6f7f5161a)
 
 
